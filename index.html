@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <meta charset="UTF"-8>
+       <meta name="viewport" content="width=device-width,initial-scale=1.0">
+      <title>Beauty Secrets</title>
+       <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+        <!--Tela inicial-->    
+
+       <section id="inicio">
+
+      <h1>Beauty Secrets</h1>
+      <p>A sua loja de skincare</p>
+
+      <button onclick="abrirloja()">Entrar</button>
+ </section>
+
+        <!--Dentro da loja-->
+
+    <section id="loja" style="display:none;">
+        
+        <header>
+            <h1>Beauty Secrets</h1>
+
+            
+        </header>
+
+        <h2>Produtos</h2>
+
+        <div class="produtos">
+
+
+        <div class="produto">
+        
+        <img src="imagem/IMG-20260731-WA0036 (1).jpg" alt="produto" >
+        
+
+        <h3>Kit maternidade Mustela</h3>
+
+        <p>Indispensavel para as recém mamãs</p>
+
+        <strong>85.000 kz</strong>
+
+        <button onclick="adicionar(`Kit maternidade Mustela` ,85000)">Adicionar ao carrinho</button>
+
+        </div>
+
+       <div class="produto">
+        
+        <img src="imagem/IMG-20260731-WA0037 (1).jpg" alt="produto">
+
+        <h3>Kit óleo + creme palmers</h3>
+
+        <p>Combo perfeito para garantir hidratação intesa de até 48h</p>
+        
+        <strong>25.000 kz (Cada item)</strong>
+     
+        <button onclick="adicionar(`Kit óleo + creme palmers` , 25000)">Adicionar ao carrinho</button>
+
+       </div>
+
+      <div class="produto">
+      
+        <img src="imagem/IMG-20260731-WA0038 (2).jpg" alt="protudo">
+
+        <h3>Serum Niacinamida</h3>
+        
+        <p>Niacinamida 10% + zinco 1% 30ml</p>
+
+        <strong>28.800 kz</strong>
+
+        <button onclick="adicionar(`Serum Niacinamida` , 28000)">Adicionar ao carrinho</button>
+      </div>
+
+    <div class="produto">
+            <img src="imagem/IMG-20260731-WA0039 (1).jpg" alt="protudo">
+
+            <h3>Eucerin Anti-Pigment Dual Sérum.</h3>
+            <p>É um sérum eficaz para reduzir as manchas escuras.</p>
+            <strong>52.700 kz</strong>
+
+            <button onclick="adicionar(`Eucerin Anti-Pigment`, 52700)">Adicionar ao carrinho</button>
+    </div>         
+          
+            <div class="produto">
+                <img src="imagem/IMG-20260731-WA0040 (1).jpg" alt="produto">
+
+                <h3>Gel espuma </h3>
+                <p>Para eliminar o excesso de oleosidade da pele do rosto e corpo</p>
+                <strong>25.800 kz</strong>
+
+                <button onclick="adicionar(`Sérum vitamina c Garnier`, 25800)">Adicionar ao carrinho</button>
+            </div>
+                   <div class="produto">
+                    <img src="imagem/IMG-20260731-WA0041 (1).jpg" alt="produto">
+
+                    <h3>La Roche-posay</h3>
+                    <p>Oleo de limpeza hidrata, alivia a irritação</p>
+                    <strong>34.500 kz</strong>
+
+                    <button onclick="adicionar(`La Roche-posay`, 34500)">Adicionar ao carrinho</button>
+                   </div>
+                          
+                         <div class="produto" >
+                          
+                            <img src="imagem/IMG-20260731-WA0042 (1).jpg" alt="produto">
+
+                            <h3>La Roche-Posey Lipikar Baume</h3>
+                            <p>Balsamo para o corpo alivia imediatamente a pele e ajuda a espaçar os surtos de secura. </p>
+                            <strong>44.200 kz</strong>
+
+                            <button onclick="adicionar(`La Roche-Posay Lipikar Baume`, 44200)">Adicionar ao carrinho</button>
+                         </div>
+                                <div class="produto">
+
+                                    <img src="imagem/IMG-20260731-WA0043 (1).jpg" alt="produto">
+
+                                    <h3>Creme facial iluminadar de vitamina c Garnier</h3>
+                                    <p>Creme hidratante com certuficado biologico, é enrequecido com vitamina c.</p>
+                                    <strong>22.500 kz</strong>
+                                    <button onclick="adicionar(`Creme facial iluminadar vitamina C`, 22500)">Adicionar ao carrinho</button>
+                                </div>
+                                         
+                                  <div class="produto">
+                                    
+                                    <img src="imagem/IMG-20260731-WA0044 (1).jpg" alt="produto">
+
+                                    <h3>Sérum vitamina c Garnier</h3>
+                                    <p>Sérum Anti-Manchas vitamina c reduz visivelmente as manchas escuras </p>
+                                    <strong>30.800 kz</strong>
+
+                                    <button onclick="adicionar(`Sérum vitamina C Garnier`, 30800)">Adicionar ao carrinho</button>
+
+                                  </div>
+
+                                      <div class="produto">
+                                       
+                                        <img src="imagem/IMG-20260731-WA0045 (1).jpg" alt="produto">
+
+                                        <h3>Sérum anti manchas vitamina c noite</h3>
+                                        <p>10% vitamina C pura e acido hialurico adequado para todos os tipos de pele.</p>
+                                        <strong>30.800 kz</strong>
+
+                                        <button onclick="adicionar(`Serum anti manchas vitamina c noite`, 30800)">Adicionar ao carrinho</button>
+
+                                      </div>
+
+                                        <div class="produto">
+                                         
+                                            <img src="imagem/IMG-20260731-WA0046 (1).jpg" alt="produto">
+
+                                            <h3>Gel de limpeza facial Effaclar</h3>
+                                            <p> Purifica delicadamente a pele oleosa sem deixar ressequida</p>
+                                            <strong>30.800 kz</strong>
+
+                                            <button onclick="adicionar(`Gel de limpeza facial Effaclar`, 30800)">Adicionar ao carrinho</button>
+
+                                        </div>
+
+                                                  <div class="produto">
+
+                                                     <img src="imagem/IMG-20260731-WA0048 (1).jpg" alt="produto">
+
+                                                     <h3>Anthelios UVmune 400 oil-control fluido SPF50</h3>
+                                                     <p>Cuidado ideal para a pele oleosa apresenta uma textura ultra-leve</p>
+                                                     <strong>43.800 kz</strong>
+
+                                                     <button onclick="adicionar(`Anthelios UVmune 400`, 43800)">Adicionar ao carrinho</button>
+
+                                                  </div>
+                                        </div>
+        
+
+        <!--carrinho-->
+
+       <div class="carrinho">
+
+        <h2>Carrinho</h2>
+
+        <div id="lista"></div>
+
+        <h3 id="total">Total: 0 kz</h3>
+
+        <button onclick="comprar()">Finalizar a compra</button>
+
+       </div>
+
+    </section>
+        
+    <script src="script.js"></script>
+
+</body>
+
+
+</html>

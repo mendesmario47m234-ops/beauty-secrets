@@ -1,0 +1,182 @@
+*{
+   margin:0;
+   padding: 0;
+   font-family: Arial, Helvetica, sans-serif;
+
+
+}
+
+body{
+      background:#FFFBEA;
+      color: black;
+      font-family: Arial, sans-serif;
+
+}
+
+
+
+
+#inicio{
+      height:100vh;
+      background:yellow;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+
+}
+
+#inicio h1{
+      
+    font-size: 55px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+ #incio p{
+           
+    font-size: 22px;
+    margin-bottom: 30px;
+
+ }
+
+  button{
+          display: block;
+          background: #FFD700;
+          color: #000;
+          border:none;
+          margin: 15px auto;
+          padding: 12px 20px;
+          border-radius: 8px;
+          cursor: pointer;
+          
+
+  }
+
+    button:hover{
+
+            background: #FFC107;
+
+    }
+
+    #loja{
+           padding:30px;
+    }
+
+    header{
+        background: #FFD700;
+        color: #fff;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    header h1{
+        margin:0;
+    }
+
+       nav a{
+              color: #FFF;
+              text-decoration: none;
+              margin-left: 20px;
+              font-weight: bold;
+       }
+
+       nav a:hover{
+                    color: #000;
+       }
+
+
+
+    h2{
+         text-align: center;
+         margin: 30px;
+    }
+
+    .produtos{
+      margin: 0 auto;
+           width: 50%;
+           padding: 0;
+           display: grid;
+           flex-wrap: wrap;
+           justify-content: center;
+           gap:20px;
+          grid-template-columns: repeat(3, 1fr);
+    }
+
+     .produto{
+          background: #fff;
+          width: 250px;
+          border: 1px solid #000;
+          border-radius: 15px;
+          box-shadow:0 4px 10px rgba(0,0,0,0.15);
+          padding: 20px;
+          text-align: center;
+
+     }
+
+      .produto img{
+               width: 250px;
+               height: 250px;
+               object-fit: cover;
+               margin-bottom: 15px;
+      
+      }
+
+      .produto h3{
+
+        margin: 10px;
+        
+      }
+
+      .produto p{
+
+        margin: 10px;
+
+      }
+
+      .produto strong{
+
+       display: block;
+       font-size: 20px;
+       margin: 15px;
+
+      }
+
+      .carrinho{
+        position: fixed;
+        right: 20px;
+        top: 120px;
+        margin: 50px auto;
+        max-width: 500px;
+        padding: 20px;
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        background: white;
+      }
+
+      #lista div{
+                 padding: 10px;
+                 border-bottom: 1px solid black;
+      }
+
+      #total {
+
+        margin: 20px;
+
+      }
+
+      @media(max-width:700px) {
+        
+        #inicio h1{
+
+            font-size: 40px;
+        }
+
+        .produto{
+            flex-direction: column;
+            align-items: center;
+        }
+      }
+
